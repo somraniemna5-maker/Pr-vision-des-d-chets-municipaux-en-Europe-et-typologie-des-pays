@@ -1,0 +1,28 @@
+{
+  "pays": 38,
+  "annee_min": 1995,
+  "annee_max": 2024,
+  "observations_GEN": 1001,
+  "valeurs_signalees": 1137,
+  "manquants_pct": {
+    "gen": 0.5,
+    "gdp": 1.4,
+    "recyclage": 5.7,
+    "compostage": 5.5,
+    "valorisation_energ": 5.1,
+    "decharge": 1.6
+  },
+  "test_start": 2021,
+  "test_end": 2024,
+  "train_start": 1998,
+  "n_train": 732,
+  "n_test": 142,
+  "meilleur": "SVM",
+  "cible_meilleur": "variation",
+  "K": 2,
+  "pays_clustering": 35,
+  "pays_exclus": [
+    "MK",
+    "XK"
+  ]
+}
