@@ -1,7 +1,3 @@
-# %% [markdown]
-# # Sujet 7 : prévision des déchets municipaux et typologie des pays
-# Données : Eurostat `env_wasmun` (déchets) et `nama_10_pc` (PIB/habitant).
-# Question : les modèles ML battent-ils la persistance (valeur de l'année précédente) ?
 
 # %% Imports et configuration
 import json, time, itertools, pathlib, warnings
