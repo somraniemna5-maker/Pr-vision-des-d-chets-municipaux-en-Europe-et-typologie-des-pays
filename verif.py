@@ -1,4 +1,3 @@
-"""À placer à côté de pipeline.py, puis : python verif.py"""
 from pipeline import *
 
 print("\n1. MAE de la persistance sur la validation (SVM : voir resultats.csv)")
